@@ -1,6 +1,6 @@
 # RavenArc
 
-> RavenArc is an independent publication on strategy and consequential decisions for chief executives, boards and senior leaders. Founded and edited by Ishan Kashyap. Every piece shows its sources and states what would change our view.
+> RavenArc is an independent publication on strategy and consequential decisions for chief executives, boards and senior leaders. Every piece shows its sources and states what would change our view.
 
 ## Topics
 - [Corporate strategy](https://ravenarcgroup.com/topics/corporate-strategy): where to compete (new writing in preparation)
@@ -15,6 +15,5 @@
 - [The RavenArc Decision Method](https://ravenarcgroup.com/method): six questions for any consequential decision
 - [Cost-of-delay calculator](https://ravenarcgroup.com/tools/cost-of-delay)
 - [Decision Room podcast](https://ravenarcgroup.com/podcast)
-- [About the founder](https://ravenarcgroup.com/about)
 - [Editorial standards](https://ravenarcgroup.com/standards)
 - [RSS feed](https://ravenarcgroup.com/feed.xml)
