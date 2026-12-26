@@ -15,5 +15,6 @@
 - [The RavenArc Decision Method](https://ravenarcgroup.com/method): six questions for any consequential decision
 - [Cost-of-delay calculator](https://ravenarcgroup.com/tools/cost-of-delay)
 - [Decision Room podcast](https://ravenarcgroup.com/podcast)
+- [About us](https://ravenarcgroup.com/about)
 - [Editorial standards](https://ravenarcgroup.com/standards)
 - [RSS feed](https://ravenarcgroup.com/feed.xml)
