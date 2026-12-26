@@ -40,11 +40,6 @@
   status = 200
 
 [[redirects]]
-  from = "/about"
-  to = "/about.html"
-  status = 200
-
-[[redirects]]
   from = "/podcast"
   to = "/podcast.html"
   status = 200
@@ -154,3 +149,8 @@
   to = "/#latest"
   status = 302
   force = true
+
+[[redirects]]
+  from = "/about"
+  to = "/about.html"
+  status = 200
